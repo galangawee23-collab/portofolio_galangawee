@@ -150,33 +150,44 @@
         var docProg = clamp01(y / s.docScrollMax);
         s.bar.style.transform = "scaleX(" + docProg.toFixed(4) + ")";
 
-        /* 2. Hero parallax scrub (Beranda only) */
+        /* 2. Subtle ambient arc parallax */
+        if (s.arc1) s.arc1.style.transform = "translate3d(0," + (-y * 0.06).toFixed(1) + "px,0)";
+        if (s.arc2) s.arc2.style.transform = "translate3d(0," + (-y * 0.10).toFixed(1) + "px,0)";
+
+        /* 3. Hero parallax scrub (Beranda only) */
         if (s.heroEl && s.heroEl.offsetHeight > 0) {
           var hH = s.heroEl.offsetHeight;
-          var hp = clamp01(y / (hH * 0.85));
+          var hp = clamp01(y / (hH * 0.90));
           if (s.heroText) {
             if (hp <= 0.002) {
               s.heroText.style.transform = "";
               s.heroText.style.opacity = "";
             } else {
-              s.heroText.style.transform = "translate3d(0," + (-28 * hp).toFixed(2) + "px,0)";
-              s.heroText.style.opacity = String((1 - 0.72 * hp).toFixed(3));
+              s.heroText.style.transform = "translate3d(0," + (-72 * hp).toFixed(2) + "px,0)";
+              s.heroText.style.opacity = String((1 - 0.88 * hp).toFixed(3));
             }
           }
           if (s.heroStage) {
             if (hp <= 0.002) {
               s.heroStage.style.transform = "";
+              s.heroStage.style.opacity = "";
             } else {
-              var sc = 1 - 0.035 * hp;
+              var sc = 1 - 0.065 * hp;
               s.heroStage.style.transform =
-                "translate3d(0," + (20 * hp).toFixed(2) + "px,0) scale(" + sc.toFixed(4) + ")";
+                "translate3d(0," + (36 * hp).toFixed(2) + "px,0) scale(" + sc.toFixed(4) + ")";
+              s.heroStage.style.opacity = String((1 - 0.72 * hp).toFixed(3));
             }
           }
         }
 
-        /* 3. Scroll-scrubbed [data-reveal] items */
+        /* 4. Scroll-scrubbed [data-reveal] items (continuous 0 -> 1 across viewport) */
         var vh = s.vh;
         var scrollDelta = y - (window.scrollY || window.pageYOffset || 0);
+        var remaining = Math.max(0, s.docScrollMax - y);
+        var bottomBoost = remaining < vh * 0.42
+          ? easeOutCubic(1 - clamp01(remaining / Math.max(1, vh * 0.42)))
+          : 0;
+
         for (var i = 0; i < s.targets.length; i++) {
           var item = s.targets[i];
           var el = item.el;
@@ -192,11 +203,15 @@
           var rect = el.getBoundingClientRect();
           var naturalTop = rect.top - scrollDelta - item.ty;
 
-          /* Scrub window: enters at 98% vh, settles at 68% vh (shifted by stagger) */
-          var startY = vh * (0.98 - item.stagger);
-          var endY = vh * (0.68 - item.stagger);
-          var rawP = (startY - naturalTop) / Math.max(40, startY - endY);
-          var p = easeOutCubic(clamp01(rawP));
+          /* Scrub window: enters at 102% vh, settles at 52% vh (shifted by stagger) */
+          var startY = vh * (1.02 - item.stagger * 0.4);
+          var endY = vh * (0.52 - item.stagger);
+          var rawP = (startY - naturalTop) / Math.max(60, startY - endY);
+          var p = easeOutCubic(clamp01(Math.max(rawP, bottomBoost)));
+
+          if (item.underline) {
+            item.underline.style.transform = "scaleX(" + (0.2 + 0.8 * p).toFixed(3) + ")";
+          }
 
           if (p >= 0.998) {
             if (!item.settled) {
@@ -211,13 +226,15 @@
             item.settled = false;
             el.setAttribute("data-scrub-active", "1");
             el.classList.add("is-visible");
-            var ty = (1 - p) * 28;
+            var ty = (1 - p) * 58;
             item.ty = ty;
-            var scale = 0.972 + 0.028 * p;
-            var op = 0.08 + 0.92 * p;
+            var scale = 0.935 + 0.065 * p;
+            var rotX = (1 - p) * 5.5;
+            var op = 0.04 + 0.96 * p;
             el.style.opacity = op.toFixed(3);
             el.style.transform =
-              "translate3d(0," + ty.toFixed(2) + "px,0) scale(" + scale.toFixed(4) + ")";
+              "perspective(900px) translate3d(0," + ty.toFixed(2) + "px,0) scale(" +
+              scale.toFixed(4) + ") rotateX(" + rotX.toFixed(2) + "deg)";
           }
         }
       }
@@ -258,6 +275,8 @@
     _scrubState.heroEl = hero;
     _scrubState.heroText = hero ? hero.querySelector(".hero-grid > [data-reveal]") : null;
     _scrubState.heroStage = document.getElementById("hero-portrait-stage");
+    _scrubState.arc1 = document.querySelector(".ambient-arc--1");
+    _scrubState.arc2 = document.querySelector(".ambient-arc--2");
 
     var targets = [];
     items.forEach(function (el) {
@@ -274,14 +293,15 @@
         var siblings = el.parentElement.children;
         for (var j = 0; j < siblings.length; j++) {
           if (siblings[j] === el) {
-            idx = j % 3;
+            idx = j % 5;
             break;
           }
         }
       }
       targets.push({
         el: el,
-        stagger: idx * 0.055,
+        underline: el.querySelector(".section-underline"),
+        stagger: idx * 0.045,
         settled: false,
         ty: 0
       });
@@ -566,7 +586,7 @@
       elSkillsGrid.innerHTML = t.minatDesain
         .map(function (item, idx) {
           return (
-            '<div class="skill-glass-card">' +
+            '<div class="skill-glass-card" data-reveal>' +
             '  <div class="skill-icon-box" aria-hidden="true">' + getSkillIconSvg(item, idx) + "</div>" +
             '  <div class="skill-card-label">' + escapeHtml(item) + "</div>" +
             "</div>"

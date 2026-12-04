@@ -2261,21 +2261,6 @@
       }
     });
 
-    document.querySelectorAll(".work-card img").forEach(function (img) {
-      var box = img.parentElement;
-      if (!box) return;
-      box.style.overflow = "hidden";
-      var r = box.getBoundingClientRect();
-      var p = clamp((vh * 0.88 - r.top) / (vh * 0.42));
-      img.style.transition = p >= 1 ? "" : "none";
-      if (p >= 1) {
-        img.style.clipPath = "";
-        img.style.transform = "";
-      } else {
-        img.style.clipPath = "inset(0 0 " + ((1 - p) * 100).toFixed(1) + "% 0)";
-        img.style.transform = "scale(" + (1.12 - 0.12 * p).toFixed(4) + ")";
-      }
-    });
   }
 
   function queue() {

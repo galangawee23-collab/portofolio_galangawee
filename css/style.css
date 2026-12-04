@@ -2473,3 +2473,47 @@ img {
 html, body { max-width: 100%; overflow-x: clip; }
 img, video, svg { max-width: 100%; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+/* ===== Soft motion & lively interactions ===== */
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    --soft-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  @keyframes pageSoftIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  body { animation: pageSoftIn 0.6s var(--soft-ease) both; }
+
+  a, button, .work-card, .skill-glass-card {
+    transition-timing-function: var(--soft-ease);
+  }
+
+  .work-card,
+  .skill-glass-card {
+    transition-property: transform, box-shadow, border-color, background-color, opacity;
+    transition-duration: 0.45s;
+  }
+
+  header a, nav a, button, [class*="btn"] {
+    transition-property: transform, background-color, color, box-shadow, border-color, opacity;
+    transition-duration: 0.3s;
+  }
+
+  .work-card:active { transform: translateY(-2px) scale(0.99); }
+  button:active, [class*="btn"]:active { transform: scale(0.96); }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .work-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 22px 44px rgba(0, 0, 0, 0.35);
+  }
+  .skill-glass-card:hover { transform: translateY(-5px); }
+  header a:hover, nav a:hover { transform: translateY(-1px); }
+  button:hover, [class*="btn"]:hover { transform: translateY(-2px); }
+}
+/* ===== end soft motion ===== */

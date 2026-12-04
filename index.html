@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darul Galang Aditya — Portofolio Creative &amp; DKV</title>
+  <meta name="description"
+    content="Portofolio resmi Darul Galang Aditya — Pelajar Desain Komunikasi Visual (DKV). Graphic Design, Poster Design, Visual Branding, dan Eksplorasi Visual." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body data-page="beranda">
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-arc ambient-arc--1"></div>
+    <div class="ambient-arc ambient-arc--2"></div>
+    <canvas id="bg-3d-canvas" class="bg-3d-canvas"></canvas>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html" aria-label="Beranda Darul Galang Aditya">
+        <span class="brand-box">DGA</span>
+        <span class="brand-text">
+          <span class="brand-name">Darul Galang Aditya</span>
+          <span class="brand-role">DKV · Creative Portfolio</span>
+        </span>
+      </a>
+
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a class="nav-link is-active" href="index.html">Beranda</a></li>
+          <li><a class="nav-link" href="karya.html">Karya</a></li>
+          <li><a class="nav-link" href="penghargaan.html">Penghargaan</a></li>
+          <li><a class="nav-link" href="tentang.html">Tentang</a></li>
+          <li><a class="nav-link" href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="nav-cta" href="kontak.html">Hubungi &rarr;</a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka Menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer">
+    <ul class="mobile-nav-list">
+      <li class="mobile-nav-item"><a class="mobile-nav-link is-active" href="index.html"><span>Beranda</span><span
+            class="mobile-nav-index">01</span></a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="karya.html"><span>Karya</span><span
+            class="mobile-nav-index">02</span></a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="penghargaan.html"><span>Penghargaan</span><span
+            class="mobile-nav-index">03</span></a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="tentang.html"><span>Tentang</span><span
+            class="mobile-nav-index">04</span></a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="kontak.html"><span>Kontak</span><span
+            class="mobile-nav-index">05</span></a></li>
+    </ul>
+    <div class="footer-meta">Darul Galang Aditya · Desain Komunikasi Visual</div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-shell">
+        <div data-reveal>
+          <div class="hero-badges">
+            <span class="eyebrow">Portofolio Creative</span>
+            <span class="status-pill"><span class="status-dot"></span> <span id="hero-status">Pelajar Desain Komunikasi
+                Visual (DKV)</span></span>
+          </div>
+
+          <h1 class="hero-editorial-title">
+            <span class="hero-sparkle" aria-hidden="true"><i></i><i></i><i></i></span><span class="hero-word-cream"
+              id="hero-h1-1">Visual</span><br />
+            <span class="hero-word-white" id="hero-h1-2">Character</span><span class="hero-word-script"
+              id="hero-h1-3">&amp; Identity</span>
+            <span class="hero-year-tag">2026</span>
+          </h1>
+
+          <div class="hero-signature" id="hero-signature">Darul Galang Aditya</div>
+
+          <p class="hero-intro" id="hero-intro">
+            Mengubah ide menjadi karya visual yang memiliki karakter, makna, dan identitas tersendiri — bukan sekadar
+            estetika, tetapi visual yang menyampaikan pesan dan menciptakan kesan.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="karya.html">Lihat Semua Karya &rarr;</a>
+            <a class="btn btn-outline" href="penghargaan.html">Penghargaan &amp; Sertifikat</a>
+            <a class="btn btn-outline" href="tentang.html">Profil &amp; Kemampuan</a>
+          </div>
+
+          <div class="hero-identity-bar">
+            <div>
+              <span class="meta-cell-label">Identitas</span>
+              <span class="meta-cell-value" id="hero-nama">DARUL GALANG ADITYA</span>
+            </div>
+            <div>
+              <span class="meta-cell-label">Fokus Bidang</span>
+              <span class="meta-cell-value" id="hero-fokus">Graphic Design, Poster Design, Visual Branding, dan
+                Eksplorasi Visual.</span>
+            </div>
+            <div>
+              <span class="meta-cell-label">Lokasi / Domisili</span>
+              <span class="meta-cell-value" id="hero-lokasi">[ISI DI SINI]</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-portrait-stage-free" id="hero-portrait-stage" data-reveal>
+          <!-- Technical wireframe & translucent blueprint design tools synced with 3D backdrop -->
+          <div class="hero-tools-scene" aria-hidden="true">
+            <svg class="hero-blueprint-orbit" viewBox="0 0 520 580" fill="none">
+              <defs>
+                <linearGradient id="orbitBlueGrad" x1="60" y1="500" x2="460" y2="120" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#2563eb" stop-opacity="0.08" />
+                  <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.52" />
+                  <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.14" />
+                </linearGradient>
+              </defs>
+              <!-- Thin luminous geometric orbital arcs mirroring bg-3d.js rings -->
+              <ellipse cx="262" cy="296" rx="205" ry="118" transform="rotate(-24 262 296)" stroke="url(#orbitBlueGrad)" stroke-width="1.35" />
+              <ellipse cx="262" cy="296" rx="172" ry="94" transform="rotate(-24 262 296)" stroke="rgba(248, 250, 252, 0.16)" stroke-width="0.9" stroke-dasharray="5 7" />
+              <path d="M84 446 C 145 256, 252 132, 434 214" stroke="rgba(56, 189, 248, 0.28)" stroke-width="1.6" stroke-linecap="round" />
+              <!-- Construction nodes -->
+              <circle cx="118" cy="186" r="2.6" fill="#38bdf8" opacity="0.85" />
+              <circle cx="404" cy="176" r="2.2" fill="#f8fafc" opacity="0.72" />
+              <circle cx="392" cy="402" r="2.8" fill="#60a5fa" opacity="0.8" />
+              <circle cx="112" cy="396" r="2.2" fill="#38bdf8" opacity="0.7" />
+            </svg>
+
+            <span class="hero-accent-spark hero-accent-spark--1">✦</span>
+            <span class="hero-accent-spark hero-accent-spark--2">+</span>
+            <span class="hero-accent-spark hero-accent-spark--3">✦</span>
+            <span class="hero-accent-spark hero-accent-spark--4">+</span>
+
+            <!-- Deep Background Blueprint Sketch Sheet Left -->
+            <div class="creative-obj creative-obj--sketch-left" data-tool="sketchLeft">
+              <svg viewBox="0 0 180 202" fill="none">
+                <defs>
+                  <linearGradient id="bpLeftFill" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0f1e3a" stop-opacity="0.72" />
+                    <stop offset="100%" stop-color="#0a1224" stop-opacity="0.45" />
+                  </linearGradient>
+                </defs>
+                <!-- Translucent dark-navy blueprint card -->
+                <rect x="10" y="10" width="158" height="180" rx="8" fill="url(#bpLeftFill)" stroke="rgba(56, 189, 248, 0.56)" stroke-width="1.4" />
+                <rect x="16" y="16" width="146" height="168" rx="5" stroke="rgba(255, 255, 255, 0.12)" stroke-width="0.8" stroke-dasharray="3 4" />
+                <!-- Blueprint grid lines -->
+                <line x1="22" y1="44" x2="156" y2="44" stroke="rgba(56, 189, 248, 0.16)" stroke-width="0.9" />
+                <line x1="22" y1="74" x2="156" y2="74" stroke="rgba(56, 189, 248, 0.16)" stroke-width="0.9" />
+                <line x1="22" y1="104" x2="156" y2="104" stroke="rgba(56, 189, 248, 0.16)" stroke-width="0.9" />
+                <line x1="22" y1="134" x2="156" y2="134" stroke="rgba(56, 189, 248, 0.16)" stroke-width="0.9" />
+                <line x1="58" y1="22" x2="58" y2="178" stroke="rgba(37, 99, 235, 0.18)" stroke-width="0.9" />
+                <line x1="118" y1="22" x2="118" y2="178" stroke="rgba(37, 99, 235, 0.18)" stroke-width="0.9" />
+                <!-- Wireframe pyramid & circle construction -->
+                <path d="M36 150 L88 52 L140 136 Z" fill="rgba(37, 99, 235, 0.14)" stroke="rgba(248, 250, 252, 0.78)" stroke-width="1.35" />
+                <line x1="88" y1="52" x2="86" y2="144" stroke="rgba(56, 189, 248, 0.72)" stroke-width="1.15" stroke-dasharray="4 3" />
+                <circle cx="88" cy="108" r="28" stroke="rgba(56, 189, 248, 0.45)" stroke-width="1.1" stroke-dasharray="4 3" />
+                <!-- Glowing vertex nodes -->
+                <circle cx="88" cy="52" r="3.2" fill="#38bdf8" />
+                <circle cx="36" cy="150" r="2.6" fill="#f8fafc" />
+                <circle cx="140" cy="136" r="2.6" fill="#f8fafc" />
+                <circle cx="86" cy="144" r="2.4" fill="#60a5fa" />
+              </svg>
+            </div>
+
+            <!-- Focal Supporting Wireframe 3D Faceted Pencil (Upper Left) -->
+            <div class="creative-obj creative-obj--pencil" data-tool="pencil">
+              <svg viewBox="0 0 84 340" fill="none">
+                <defs>
+                  <linearGradient id="wfPencilBody" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.34" />
+                    <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.22" />
+                    <stop offset="100%" stop-color="#0f172a" stop-opacity="0.55" />
+                  </linearGradient>
+                  <linearGradient id="wfPencilCone" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#f8fafc" stop-opacity="0.22" />
+                    <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.10" />
+                  </linearGradient>
+                </defs>
+                <!-- Glowing graphite point polygon -->
+                <polygon points="42,6 31,34 53,34" fill="rgba(56, 189, 248, 0.45)" stroke="#f8fafc" stroke-width="1.5" stroke-linejoin="round" />
+                <circle cx="42" cy="6" r="3" fill="#38bdf8" />
+                <!-- Translucent faceted cone -->
+                <polygon points="31,34 16,80 68,80 53,34" fill="url(#wfPencilCone)" stroke="rgba(248, 250, 252, 0.85)" stroke-width="1.5" stroke-linejoin="round" />
+                <line x1="42" y1="6" x2="32" y2="80" stroke="rgba(56, 189, 248, 0.55)" stroke-width="1.1" />
+                <line x1="42" y1="6" x2="54" y2="80" stroke="rgba(56, 189, 248, 0.42)" stroke-width="1.1" />
+                <!-- Semi-3D hexagonal wireframe shaft -->
+                <rect x="16" y="80" width="52" height="202" fill="url(#wfPencilBody)" stroke="rgba(56, 189, 248, 0.86)" stroke-width="1.6" />
+                <rect x="31" y="80" width="22" height="202" fill="rgba(56, 189, 248, 0.10)" stroke="rgba(248, 250, 252, 0.55)" stroke-width="1.1" />
+                <!-- Internal X-ray axis & diagonal construction truss -->
+                <line x1="42" y1="80" x2="42" y2="282" stroke="rgba(56, 189, 248, 0.35)" stroke-width="1" stroke-dasharray="5 4" />
+                <line x1="16" y1="150" x2="68" y2="150" stroke="rgba(248, 250, 252, 0.22)" stroke-width="1" />
+                <line x1="16" y1="220" x2="68" y2="220" stroke="rgba(248, 250, 252, 0.22)" stroke-width="1" />
+                <!-- Ferrule wireframe collar -->
+                <rect x="16" y="282" width="52" height="22" fill="rgba(226, 232, 240, 0.16)" stroke="rgba(248, 250, 252, 0.82)" stroke-width="1.4" />
+                <line x1="16" y1="290" x2="68" y2="290" stroke="rgba(56, 189, 248, 0.6)" stroke-width="1.1" />
+                <line x1="16" y1="296" x2="68" y2="296" stroke="rgba(56, 189, 248, 0.6)" stroke-width="1.1" />
+                <!-- End cap wireframe -->
+                <rect x="18" y="304" width="48" height="26" rx="7" fill="rgba(37, 99, 235, 0.28)" stroke="rgba(248, 250, 252, 0.72)" stroke-width="1.4" />
+                <!-- Vertex anchors -->
+                <circle cx="16" cy="80" r="2.5" fill="#f8fafc" />
+                <circle cx="68" cy="80" r="2.5" fill="#38bdf8" />
+                <circle cx="16" cy="282" r="2.4" fill="#38bdf8" />
+                <circle cx="68" cy="282" r="2.4" fill="#f8fafc" />
+              </svg>
+            </div>
+
+            <!-- Translucent 3D Wireframe Isometric Prism Eraser -->
+            <div class="creative-obj creative-obj--eraser" data-tool="eraser">
+              <svg viewBox="0 0 156 104" fill="none">
+                <defs>
+                  <linearGradient id="wfEraserBlue" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34" />
+                    <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.45" />
+                  </linearGradient>
+                </defs>
+                <!-- Hidden back-edge wireframe depth -->
+                <path d="M36 14 L138 14 L138 66 M36 14 L36 66 L138 66 M36 66 L14 86" stroke="rgba(56, 189, 248, 0.34)" stroke-width="1" stroke-dasharray="4 3" />
+                <!-- Translucent gray-white top & front block -->
+                <polygon points="36,14 138,14 116,34 14,34" fill="rgba(248, 250, 252, 0.14)" stroke="rgba(248, 250, 252, 0.78)" stroke-width="1.4" stroke-linejoin="round" />
+                <polygon points="14,34 116,34 116,86 14,86" fill="rgba(148, 163, 184, 0.14)" stroke="rgba(248, 250, 252, 0.72)" stroke-width="1.4" stroke-linejoin="round" />
+                <polygon points="116,34 138,14 138,66 116,86" fill="rgba(15, 23, 42, 0.45)" stroke="rgba(56, 189, 248, 0.62)" stroke-width="1.35" stroke-linejoin="round" />
+                <!-- Electric blue sleeve band wrapping the 3D prism -->
+                <polygon points="36,14 82,14 60,34 14,34" fill="url(#wfEraserBlue)" stroke="#38bdf8" stroke-width="1.4" stroke-linejoin="round" />
+                <polygon points="14,34 60,34 60,86 14,86" fill="rgba(37, 99, 235, 0.32)" stroke="#38bdf8" stroke-width="1.5" stroke-linejoin="round" />
+                <!-- Blueprint cross ticks -->
+                <line x1="22" y1="54" x2="50" y2="54" stroke="rgba(248, 250, 252, 0.65)" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="22" y1="64" x2="40" y2="64" stroke="rgba(56, 189, 248, 0.65)" stroke-width="1.3" stroke-linecap="round" />
+                <!-- Corner nodes -->
+                <circle cx="14" cy="34" r="2.6" fill="#f8fafc" />
+                <circle cx="116" cy="34" r="2.6" fill="#38bdf8" />
+                <circle cx="116" cy="86" r="2.4" fill="#f8fafc" />
+                <circle cx="60" cy="34" r="2.4" fill="#38bdf8" />
+              </svg>
+            </div>
+
+            <!-- Precision Wireframe Drafting Compass (Bottom Left) -->
+            <div class="creative-obj creative-obj--compass" data-tool="compass">
+              <svg viewBox="0 0 112 204" fill="none">
+                <!-- Arc guide beneath legs -->
+                <path d="M18 176 A 64 64 0 0 0 94 176" stroke="rgba(56, 189, 248, 0.45)" stroke-width="1.2" stroke-dasharray="4 3" />
+                <!-- Top handle & pivot ring -->
+                <rect x="51" y="6" width="10" height="22" rx="3" fill="rgba(56, 189, 248, 0.25)" stroke="#f8fafc" stroke-width="1.4" />
+                <circle cx="56" cy="38" r="14" fill="rgba(15, 28, 52, 0.65)" stroke="#38bdf8" stroke-width="1.8" />
+                <circle cx="56" cy="38" r="5" fill="#38bdf8" />
+                <!-- Wireframe legs -->
+                <polygon points="48,49 16,178 26,178 55,52" fill="rgba(248, 250, 252, 0.14)" stroke="rgba(248, 250, 252, 0.82)" stroke-width="1.4" stroke-linejoin="round" />
+                <polygon points="64,49 96,178 86,178 57,52" fill="rgba(37, 99, 235, 0.22)" stroke="rgba(56, 189, 248, 0.85)" stroke-width="1.4" stroke-linejoin="round" />
+                <!-- Cross adjuster bar -->
+                <line x1="26" y1="112" x2="86" y2="112" stroke="rgba(248, 250, 252, 0.72)" stroke-width="2" />
+                <circle cx="56" cy="112" r="5.5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6" />
+                <!-- Precision points -->
+                <polygon points="16,178 26,178 18,198" fill="#38bdf8" />
+                <polygon points="86,178 96,178 94,198" fill="#f8fafc" />
+              </svg>
+            </div>
+
+            <!-- Technical Wireframe Drafting Pen (Upper Right) -->
+            <div class="creative-obj creative-obj--pen" data-tool="pen">
+              <svg viewBox="0 0 54 256" fill="none">
+                <defs>
+                  <linearGradient id="wfPenGrad" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#f8fafc" stop-opacity="0.18" />
+                    <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.16" />
+                    <stop offset="100%" stop-color="#0f172a" stop-opacity="0.48" />
+                  </linearGradient>
+                </defs>
+                <!-- Nib -->
+                <polygon points="27,6 22,26 32,26" fill="rgba(56, 189, 248, 0.55)" stroke="#f8fafc" stroke-width="1.4" stroke-linejoin="round" />
+                <polygon points="22,26 16,58 38,58 32,26" fill="rgba(148, 163, 184, 0.2)" stroke="rgba(248, 250, 252, 0.82)" stroke-width="1.4" />
+                <!-- Electric blue technical collar -->
+                <rect x="16" y="58" width="22" height="24" fill="rgba(37, 99, 235, 0.42)" stroke="#38bdf8" stroke-width="1.5" />
+                <line x1="16" y1="86" x2="38" y2="86" stroke="#f8fafc" stroke-width="1.3" />
+                <!-- Translucent barrel with wireframe rib -->
+                <rect x="16" y="90" width="22" height="140" rx="6" fill="url(#wfPenGrad)" stroke="rgba(248, 250, 252, 0.72)" stroke-width="1.4" />
+                <line x1="27" y1="90" x2="27" y2="230" stroke="rgba(56, 189, 248, 0.45)" stroke-width="1" stroke-dasharray="4 4" />
+                <!-- Pocket clip wireframe -->
+                <rect x="38" y="128" width="6" height="58" rx="3" fill="rgba(56, 189, 248, 0.22)" stroke="rgba(248, 250, 252, 0.75)" stroke-width="1.2" />
+                <rect x="18" y="230" width="18" height="18" rx="4" fill="rgba(37, 99, 235, 0.32)" stroke="rgba(56, 189, 248, 0.75)" stroke-width="1.3" />
+                <circle cx="27" cy="6" r="2.5" fill="#38bdf8" />
+              </svg>
+            </div>
+
+            <!-- Hero Focal Supporting Blueprint Acrylic Ruler (Middle-Upper Right) -->
+            <div class="creative-obj creative-obj--ruler" data-tool="ruler">
+              <svg viewBox="0 0 320 82" fill="none">
+                <defs>
+                  <linearGradient id="wfRulerGlass" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+                    <stop offset="50%" stop-color="#0f172a" stop-opacity="0.46" />
+                    <stop offset="100%" stop-color="#2563eb" stop-opacity="0.22" />
+                  </linearGradient>
+                </defs>
+                <!-- Translucent glass frame + internal wireframe construction line -->
+                <rect x="4" y="6" width="312" height="70" rx="8" fill="url(#wfRulerGlass)" stroke="rgba(56, 189, 248, 0.82)" stroke-width="1.6" />
+                <rect x="9" y="11" width="302" height="60" rx="5" stroke="rgba(248, 250, 252, 0.22)" stroke-width="0.9" />
+                <!-- Polygonal diagonal truss subtle blueprint detail -->
+                <polyline points="20,76 62,38 104,76 146,38 188,76 230,38 272,76" stroke="rgba(56, 189, 248, 0.16)" stroke-width="1" />
+                <!-- Luminous metric tick marks -->
+                <line x1="34" y1="6" x2="34" y2="36" stroke="#f8fafc" stroke-width="1.7" />
+                <line x1="74" y1="6" x2="74" y2="36" stroke="#f8fafc" stroke-width="1.7" />
+                <line x1="114" y1="6" x2="114" y2="36" stroke="#f8fafc" stroke-width="1.7" />
+                <line x1="154" y1="6" x2="154" y2="36" stroke="#f8fafc" stroke-width="1.7" />
+                <line x1="194" y1="6" x2="194" y2="36" stroke="#f8fafc" stroke-width="1.7" />
+                <line x1="234" y1="6" x2="234" y2="36" stroke="#f8fafc" stroke-width="1.7" />
+                <line x1="274" y1="6" x2="274" y2="36" stroke="#f8fafc" stroke-width="1.7" />
+                <!-- Half ticks -->
+                <line x1="54" y1="6" x2="54" y2="24" stroke="rgba(56, 189, 248, 0.72)" stroke-width="1.3" />
+                <line x1="94" y1="6" x2="94" y2="24" stroke="rgba(56, 189, 248, 0.72)" stroke-width="1.3" />
+                <line x1="134" y1="6" x2="134" y2="24" stroke="rgba(56, 189, 248, 0.72)" stroke-width="1.3" />
+                <line x1="174" y1="6" x2="174" y2="24" stroke="rgba(56, 189, 248, 0.72)" stroke-width="1.3" />
+                <line x1="214" y1="6" x2="214" y2="24" stroke="rgba(56, 189, 248, 0.72)" stroke-width="1.3" />
+                <line x1="254" y1="6" x2="254" y2="24" stroke="rgba(56, 189, 248, 0.72)" stroke-width="1.3" />
+                <!-- Technical numerals -->
+                <text x="34" y="56" fill="rgba(248, 250, 252, 0.88)" font-size="11" font-family="monospace" text-anchor="middle">01</text>
+                <text x="74" y="56" fill="rgba(248, 250, 252, 0.88)" font-size="11" font-family="monospace" text-anchor="middle">02</text>
+                <text x="114" y="56" fill="rgba(248, 250, 252, 0.88)" font-size="11" font-family="monospace" text-anchor="middle">03</text>
+                <text x="154" y="56" fill="rgba(248, 250, 252, 0.88)" font-size="11" font-family="monospace" text-anchor="middle">04</text>
+                <text x="194" y="56" fill="rgba(248, 250, 252, 0.88)" font-size="11" font-family="monospace" text-anchor="middle">05</text>
+                <text x="234" y="56" fill="rgba(248, 250, 252, 0.88)" font-size="11" font-family="monospace" text-anchor="middle">06</text>
+                <circle cx="294" cy="44" r="6" fill="rgba(56, 189, 248, 0.14)" stroke="#38bdf8" stroke-width="1.5" />
+                <circle cx="294" cy="44" r="2" fill="#f8fafc" />
+              </svg>
+            </div>
+
+            <!-- Translucent Geometric Design Marker (Lower-Mid Right) -->
+            <div class="creative-obj creative-obj--marker" data-tool="marker">
+              <svg viewBox="0 0 64 270" fill="none">
+                <defs>
+                  <linearGradient id="wfMarkerFill" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#0f172a" stop-opacity="0.72" />
+                    <stop offset="48%" stop-color="#1e3a8a" stop-opacity="0.45" />
+                    <stop offset="100%" stop-color="#090c12" stop-opacity="0.75" />
+                  </linearGradient>
+                </defs>
+                <!-- Glowing chisel felt tip -->
+                <polygon points="24,6 40,6 44,24 20,24" fill="rgba(56, 189, 248, 0.45)" stroke="#38bdf8" stroke-width="1.5" stroke-linejoin="round" />
+                <polygon points="18,24 46,24 50,52 14,52" fill="rgba(148, 163, 184, 0.16)" stroke="rgba(248, 250, 252, 0.78)" stroke-width="1.4" stroke-linejoin="round" />
+                <!-- Main faceted wireframe barrel -->
+                <rect x="12" y="52" width="40" height="164" rx="7" fill="url(#wfMarkerFill)" stroke="rgba(56, 189, 248, 0.72)" stroke-width="1.5" />
+                <rect x="18" y="52" width="12" height="164" fill="rgba(248, 250, 252, 0.06)" />
+                <line x1="32" y1="52" x2="32" y2="216" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1" stroke-dasharray="4 4" />
+                <!-- Center telemetry label band -->
+                <rect x="12" y="96" width="40" height="66" fill="rgba(37, 99, 235, 0.18)" stroke="rgba(248, 250, 252, 0.35)" stroke-width="1.1" />
+                <line x1="20" y1="114" x2="44" y2="114" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" />
+                <line x1="20" y1="126" x2="38" y2="126" stroke="rgba(248, 250, 252, 0.65)" stroke-width="1.8" stroke-linecap="round" />
+                <line x1="20" y1="136" x2="32" y2="136" stroke="rgba(248, 250, 252, 0.38)" stroke-width="1.6" stroke-linecap="round" />
+                <!-- Electric blue tail cap -->
+                <rect x="12" y="216" width="40" height="44" rx="8" fill="rgba(37, 99, 235, 0.42)" stroke="#38bdf8" stroke-width="1.6" />
+                <circle cx="12" cy="52" r="2.4" fill="#f8fafc" />
+                <circle cx="52" cy="216" r="2.4" fill="#38bdf8" />
+              </svg>
+            </div>
+
+            <!-- Deep Background Wireframe Polyhedron Blueprint Sheet Right -->
+            <div class="creative-obj creative-obj--sketch-right" data-tool="sketchRight">
+              <svg viewBox="0 0 186 206" fill="none">
+                <defs>
+                  <linearGradient id="bpRightFill" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#15284c" stop-opacity="0.65" />
+                    <stop offset="100%" stop-color="#090f1e" stop-opacity="0.45" />
+                  </linearGradient>
+                </defs>
+                <rect x="10" y="10" width="164" height="184" rx="8" fill="url(#bpRightFill)" stroke="rgba(248, 250, 252, 0.42)" stroke-width="1.35" />
+                <!-- Polyhedron & golden-ratio vector plot -->
+                <circle cx="92" cy="102" r="46" stroke="rgba(56, 189, 248, 0.55)" stroke-width="1.25" stroke-dasharray="5 3.5" />
+                <polygon points="92,42 140,128 44,128" fill="rgba(56, 189, 248, 0.1)" stroke="rgba(248, 250, 252, 0.82)" stroke-width="1.4" />
+                <polygon points="92,162 140,76 44,76" stroke="rgba(96, 165, 250, 0.46)" stroke-width="1.1" />
+                <line x1="24" y1="102" x2="160" y2="102" stroke="rgba(56, 189, 248, 0.45)" stroke-width="1" />
+                <line x1="92" y1="26" x2="92" y2="178" stroke="rgba(248, 250, 252, 0.22)" stroke-width="1" />
+                <circle cx="92" cy="102" r="4" fill="#38bdf8" />
+                <circle cx="92" cy="42" r="2.5" fill="#f8fafc" />
+                <circle cx="140" cy="128" r="2.5" fill="#38bdf8" />
+                <circle cx="44" cy="128" r="2.5" fill="#38bdf8" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Foreground Cutout Subject Layer (Dominant Hero Focus, Realistic, White Die-Cut Outline) -->
+          <figure class="hero-portrait-figure" id="hero-portrait-figure">
+            <img id="hero-portrait" class="hero-portrait-img" src="assets/profil-transparent.png"
+              alt="Potret Darul Galang Aditya" width="570" height="1058" decoding="async" />
+          </figure>
+
+          <!-- Touch / mobile subtle interaction cue -->
+          <button type="button" class="hero-tools-touch-hint" id="hero-tools-toggle"
+            aria-label="Aktifkan atau tenangkan animasi alat desain" aria-pressed="false">
+            <span class="hint-dot"></span>
+            <span class="hint-label">Sentuh untuk animasi alat desain</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" aria-label="Skills dan Software">
+      <div class="container">
+        <div class="section-header-centered" data-reveal>
+          <span class="eyebrow">Keahlian &amp; Perangkat</span>
+          <h2 class="section-heading-mix">Skills <span class="script-part">Software</span></h2>
+          <div class="section-underline" aria-hidden="true"></div>
+          <p class="section-lead">
+            Fokus keahlian utama dalam Desain Komunikasi Visual beserta tools yang digunakan untuk mengeksekusi konsep
+            hingga hasil akhir.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-showcase" data-reveal></div>
+
+        <div class="tools-dock-wrap" data-reveal>
+          <span class="tools-dock-label">Tools:</span>
+          <div class="tools-dock" id="tools-dock"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header-split" data-reveal>
+          <div>
+            <span class="eyebrow">Kurasi Pilihan</span>
+            <h2 class="section-heading-mix">Karya <span class="script-part">Unggulan</span></h2>
+          </div>
+          <div class="section-meta">
+            Seluruh karya ditampilkan dengan proporsi dan warna asli tanpa pemotongan. Klik karya untuk membaca konsep,
+            tujuan, dan proses pembuatannya.
+          </div>
+        </div>
+
+        <div class="works-grid" id="featured-grid"></div>
+
+        <div style="margin-top: 34px; display: flex; justify-content: center;" data-reveal>
+          <a class="btn btn-primary" href="karya.html">Buka Galeri Lengkap (Semua Karya) &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Darul Galang Aditya</div>
+        <div class="footer-meta">Portofolio Desain Komunikasi Visual · Proporsi Karya Asli Terjaga<span
+            id="footer-preview-badge"></span></div>
+      </div>
+      <div class="footer-links">
+        <a href="karya.html">Karya</a>
+        <a href="penghargaan.html">Penghargaan</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="kontak.html">Kontak</a>
+        <a class="footer-editor-link" href="editor.html">Kelola Konten</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bg-3d.js"></script>
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

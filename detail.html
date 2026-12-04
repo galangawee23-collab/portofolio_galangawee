@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Karya — Darul Galang Aditya</title>
+  <meta name="description" content="Detail proyek desain, konsep, tujuan, proses, dan cerita di balik karya Darul Galang Aditya." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="detail">
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-arc ambient-arc--1"></div>
+    <div class="ambient-arc ambient-arc--2"></div>
+    <canvas id="bg-3d-canvas" class="bg-3d-canvas"></canvas>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html" aria-label="Beranda Darul Galang Aditya">
+        <span class="brand-box">DGA</span>
+        <span class="brand-text">
+          <span class="brand-name">Darul Galang Aditya</span>
+          <span class="brand-role">DKV · Creative Portfolio</span>
+        </span>
+      </a>
+
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Beranda</a></li>
+          <li><a class="nav-link is-active" href="karya.html">Karya</a></li>
+          <li><a class="nav-link" href="penghargaan.html">Penghargaan</a></li>
+          <li><a class="nav-link" href="tentang.html">Tentang</a></li>
+          <li><a class="nav-link" href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="nav-cta" href="kontak.html">Hubungi &rarr;</a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka Menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer">
+    <ul class="mobile-nav-list">
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="index.html"><span>Beranda</span><span class="mobile-nav-index">01</span></a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link is-active" href="karya.html"><span>Karya</span><span class="mobile-nav-index">02</span></a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="penghargaan.html"><span>Penghargaan</span><span class="mobile-nav-index">03</span></a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="tentang.html"><span>Tentang</span><span class="mobile-nav-index">04</span></a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="kontak.html"><span>Kontak</span><span class="mobile-nav-index">05</span></a></li>
+    </ul>
+    <div class="footer-meta">Darul Galang Aditya · Desain Komunikasi Visual</div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-glass" data-reveal>
+          <div class="breadcrumb">
+            <a href="index.html">Beranda</a>
+            <span>/</span>
+            <a href="karya.html">Karya</a>
+            <span>/</span>
+            <span id="detail-num">KARYA 01</span>
+            <span>·</span>
+            <span id="detail-cat">Kategori</span>
+          </div>
+          <h1 class="page-title" id="detail-title">Judul Karya</h1>
+          <p class="page-subtitle" id="detail-summary">[ISI DI SINI]</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" style="padding-top: 20px;">
+      <div class="container">
+        <div class="detail-layout">
+          <div class="detail-visuals" id="detail-visuals"></div>
+
+          <aside class="detail-sidebar">
+            <div class="glass-panel">
+              <h2 class="panel-heading">Informasi Proyek</h2>
+              <dl class="spec-list" id="detail-specs"></dl>
+            </div>
+
+            <div class="glass-panel">
+              <h2 class="panel-heading">Konsep &amp; Proses</h2>
+              <div id="detail-stories"></div>
+            </div>
+
+            <a class="btn btn-outline" href="karya.html">&larr; Kembali ke Semua Karya</a>
+          </aside>
+        </div>
+
+        <nav class="detail-pager" id="detail-pager" aria-label="Navigasi Antar Karya" data-reveal></nav>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau Karya Ukuran Penuh">
+    <div class="lightbox-bar">
+      <span class="lightbox-title" id="lightbox-title">Pratinjau Karya</span>
+      <button class="lightbox-close" id="lightbox-close" type="button">Tutup [ESC]</button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightbox-img" src="" alt="Pratinjau karya" />
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Darul Galang Aditya</div>
+        <div class="footer-meta">Portofolio Desain Komunikasi Visual · Proporsi Karya Asli Terjaga<span id="footer-preview-badge"></span></div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="karya.html">Karya</a>
+        <a href="penghargaan.html">Penghargaan</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="kontak.html">Kontak</a>
+        <a class="footer-editor-link" href="editor.html">Kelola Konten</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bg-3d.js"></script>
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+====================================================================
+PANDUAN MUDAH MENGELOLA WEBSITE PORTOFOLIO (TANPA PERLU CODING)
+Pemilik: Darul Galang Aditya
+====================================================================
+
+1. CARA MEMBUKA WEBSITE DI KOMPUTER
+   - Klik dua kali file "index.html" untuk membuka website di browser
+     (Chrome, Safari, atau Edge).
+   - Semua halaman sudah terhubung:
+     * index.html       = Halaman Beranda
+     * karya.html       = Halaman Galeri Karya
+     * detail.html      = Halaman Detail Karya
+     * penghargaan.html = Halaman Penghargaan & Sertifikat
+     * tentang.html     = Halaman Tentang / Profil
+     * kontak.html      = Halaman Kontak
+
+2. CARA MENGISI DATA "[ISI DI SINI]" ATAU MENAMBAH KARYA (TANPA CODING)
+   - Klik dua kali file "editor.html" di browser.
+   - Isi formulir yang tampil (Domisili, Software yang dikuasai,
+     Perjalanan DKV, Prestasi, maupun Konsep/Tujuan/Proses/Cerita
+     untuk masing-masing karya).
+   - Klik "Terapkan Pratinjau" untuk mengecek langsung hasilnya di
+     website.
+   - Jika sudah sesuai, klik tombol "Unduh portfolio-data.js".
+   - Pindahkan file "portfolio-data.js" yang baru diunduh ke dalam
+     folder "js/" (timpa/replace file yang lama).
+
+3. CARA MENAMBAH GAMBAR KARYA BARU
+   - Masukkan file gambar karya Anda (PNG/JPG) ke dalam folder "assets/".
+   - Buka "editor.html", klik "+ Tambah Karya Baru", lalu tulis lokasi
+     filenya, contoh: assets/POSTER-BARU.png
+   - Unduh ulang "portfolio-data.js" dan simpan ke folder "js/".
+
+4. CARA ONLINE-KAN WEBSITE GRATIS
+   - Anda bisa mengunggah satu folder "web portov" ini langsung ke
+     Netlify Drop (https://app.netlify.com/drop) cukup dengan cara
+     drag-and-drop folder, tanpa perlu coding atau server khusus.
+====================================================================
